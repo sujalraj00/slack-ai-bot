@@ -7,7 +7,7 @@ A simple Slack bot built in Node.js that converts natural language queries to SQ
 - Node.js (v16+)
 - PostgreSQL (running locally or remote)
 - Slack App with Socket Mode Enabled
-- OpenAI API Key
+- Gemini API Key
 
 ## Setup
 
