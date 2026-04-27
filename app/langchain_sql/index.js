@@ -82,3 +82,7 @@ async function generateAndExecuteSQL(question) {
 module.exports = {
     generateAndExecuteSQL
 };
+
+
+
+

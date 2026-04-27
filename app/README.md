@@ -40,3 +40,4 @@ A simple Slack bot built in Node.js that converts natural language queries to SQ
 ## Usage
 In Slack, enter:
 `/ask-data total orders by region for 2025-09-02`
+a
